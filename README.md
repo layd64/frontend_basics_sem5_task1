@@ -1,4 +1,5 @@
-# Personal Website
+# Frontend Basics - Lab 1
+# Burakov Stanislav IP-34
 
 A simple HTML website containing personal information, hobbies, favorite movies, and information about Prague - my favorite city.
 
